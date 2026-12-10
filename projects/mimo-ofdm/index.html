@@ -1,0 +1,42 @@
+---
+layout: "portfolio"
+title: "Adaptive MIMO-OFDM Transceiver Simulator"
+description: "An end-to-end MATLAB MIMO-OFDM link simulator with pilot-based channel estimation, equalization, and adaptive modulation and coding."
+permalink: "/projects/mimo-ofdm/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>Adaptive MIMO-OFDM Transceiver Simulator</h1>
+      <p>I built a MATLAB link-level simulator to examine how an adaptive MIMO-OFDM link performs under multipath fading and imperfect channel information.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Transceiver signal path">
+        <li><strong>Transmit</strong><span>Channel coding, PSK/QAM, pilots, IFFT and cyclic prefix</span></li>
+        <li><strong>MIMO channel</strong><span>Frequency-selective fading, multipath delay and Doppler</span></li>
+        <li><strong>Receive</strong><span>FFT, pilot-based estimation, equalization and decoding</span></li>
+      </ol>
+      <figcaption>Conceptual signal path. Link adaptation selects modulation and coding across subcarriers and spatial streams.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>A wireless link has to choose how aggressively to transmit while the channel varies across frequencies and spatial streams. Channel estimation and pilot overhead both affect that trade-off.</p>
+        <h2>My contribution</h2>
+        <p>I implemented the transmit and receive chains in MATLAB, including PSK/QAM, OFDM processing, the cyclic prefix, and channel coding and decoding. I modeled frequency-selective multipath and delay spread and added pilot-based channel estimation, equalization, and adaptive modulation and coding across subcarriers and spatial streams.</p>
+        <h2>Evaluation</h2>
+        <p>I used simulated BER, BLER, throughput, and spectral efficiency to evaluate the link. The scenarios included imperfect channel estimates, carrier frequency offset, and Doppler, with pilot overhead as a design trade-off.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Implementation</h2>
+        <dl>
+          <dt>Platform</dt><dd>MATLAB</dd>
+          <dt>Scope</dt><dd>End-to-end link-level simulation</dd>
+          <dt>Receiver</dt><dd>Pilot-based channel estimation and equalization</dd>
+          <dt>Link adaptation</dt><dd>Modulation and coding across subcarriers and spatial streams</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

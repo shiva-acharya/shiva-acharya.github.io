@@ -1,0 +1,41 @@
+---
+layout: "portfolio"
+title: "Deep Reinforcement Learning for Edge User Association in MEC"
+description: "A DDPG implementation in Python and PyTorch for constrained edge user association, evaluated against a greedy baseline."
+permalink: "/projects/edge-user-association/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>Deep Reinforcement Learning for Edge User Association in MEC</h1>
+      <p>I implemented Deep Deterministic Policy Gradient (DDPG) in Python and PyTorch for constrained edge user association.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="DDPG training and evaluation workflow">
+        <li><strong>Define the problem</strong><span>Specify the state, actions, and rewards for user association.</span></li>
+        <li><strong>Train the policy</strong><span>Use off-policy actor–critic learning, experience replay, and soft target updates.</span></li>
+        <li><strong>Benchmark</strong><span>Compare network performance and execution time with a greedy baseline.</span></li>
+      </ol>
+      <figcaption>Conceptual workflow from the association problem to policy evaluation.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>User association determines how users are assigned to edge resources. The project tested whether a learned policy could make those decisions under constraints and how its behavior compared with a greedy approach.</p>
+        <h2>My contribution</h2>
+        <p>I defined the state and action spaces and reward functions, implemented neural policy and Q-function approximations, and configured exploration and training hyperparameters. The DDPG implementation used experience replay and soft target updates.</p>
+        <h2>Evaluation</h2>
+        <p>I analyzed learning convergence and benchmarked network performance and execution time against a greedy baseline.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Implementation</h2>
+        <dl>
+          <dt>Tools</dt><dd>Python and PyTorch</dd>
+          <dt>Algorithm</dt><dd>DDPG with an off-policy actor–critic</dd>
+          <dt>Baseline</dt><dd>Greedy edge user association</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

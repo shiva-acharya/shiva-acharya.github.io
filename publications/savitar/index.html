@@ -1,0 +1,54 @@
+---
+layout: "portfolio"
+title: "Savitar: A Multi-Timescale Spectrum-Efficient Scheduler for O-RAN"
+description: "Savitar, an IEEE ICCCN 2025 scheduler for O-RAN that coordinates spectrum allocation, modulation and coding, and real-time beamforming."
+permalink: "/publications/savitar/"
+---
+  <main id="main" class="wrap case-study research-page">
+    <a class="text-action back" href="/publications/"><span aria-hidden="true">←</span> All publications</a>
+    <header class="case-header">
+      <p class="organization">IEEE ICCCN 2025 · Published research</p>
+      <h1>Savitar: A Multi-Timescale Spectrum-Efficient Scheduler for O-RAN</h1>
+      <p>Savitar is a downlink 5G scheduler that aims to serve every user’s data-rate requirement with as little spectrum as possible, even when the scheduler has only limited, noisy measurements of the radio channel. It divides the work across three O-RAN control loops so the decisions that depend most on fresh measurements can still run every millisecond.</p>
+      <div class="research-byline"><strong>Shiva Acharya</strong>, Shaoran Li, Wenjing Lou, and Y. Thomas Hou</div>
+      <div class="actions">
+        <a class="button button-primary" href="https://ieeexplore.ieee.org/document/11133983">View paper on IEEE Xplore <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Savitar’s O-RAN control timescales, from slowest to fastest">
+        <li><strong>Non-real-time controller</strong><span>Uses longer-term channel data to set the uncertainty margin and the number of recent samples the scheduler will use.</span></li>
+        <li><strong>Near-real-time controller</strong><span>In the reported setup, chooses which spectrum to use, who shares it, and how to encode each user’s data every 30 transmission intervals.</span></li>
+        <li><strong>Real-time distributed unit</strong><span>Uses fresher channel estimates to update the beamforming vectors every transmission interval, without rerunning the spectrum allocation.</span></li>
+      </ol>
+      <figcaption>How Savitar splits the work across O-RAN. In the paper’s 5G configuration, each transmission interval was 1 ms.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Research details">
+        <h2>Why the decisions are coupled</h2>
+        <p>Several users can share the same frequencies when the radio steers a separate signal toward each one. Sharing saves spectrum, but it can also increase interference. Beamforming affects how much interference each user sees, which limits the modulation and coding they can use and how much bandwidth they need. Optimizing all three choices together from scratch every millisecond is expensive.</p>
+
+        <h2>How Savitar makes the search tractable</h2>
+        <p>The near-real-time controller narrows the search to plausible bandwidth allocations, samples candidates, and evaluates them in parallel. It uses initial zero-forcing beamformers to check which candidates can meet every user’s rate requirement, then picks the feasible allocation that uses the fewest contiguous resource-block groups.</p>
+        <p>The distributed unit keeps that allocation and the selected modulation and coding. It uses a shorter window of recent channel samples to generate and test candidate beamformers in parallel. Among those that meet every user’s requirement and the transmit power budget, it picks the one with the highest total throughput.</p>
+
+        <h2>How it handles channel uncertainty</h2>
+        <p>Savitar uses a distributionally robust model. It builds a set of plausible channel distributions around a limited set of recent measurements, accounting for estimation error without assuming the true distribution is known. It checks the rate requirement against that uncertainty and allows a configurable risk of falling short. The paper used a 90% target for each user.</p>
+
+        <h2 id="implementation">What the evaluation showed</h2>
+        <p>The study simulated one eight-antenna radio serving 20 users over 10,000 transmission intervals. The authors timed the CUDA implementation on an NVIDIA Tesla V100. All 20 users met their required rates in at least 90% of intervals with Savitar, which used a comparable number of resource-block groups to Rudra, an earlier iterative scheduler. The modified greedy baseline used fewer groups on average but met the average-rate requirement for only 14 of 20 users.</p>
+        <p>Savitar’s real-time beamforming update ran within 1 ms in the reported timing test, and the near-real-time allocation and coding stage took about 10 ms. Rudra and the modified greedy baseline averaged about 7 and 26 seconds, respectively, for their scheduling computations.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="citation-title">
+        <h2 id="citation-title">Publication</h2>
+        <dl>
+          <dt>Venue</dt><dd>IEEE International Conference on Computer Communications and Networks (ICCCN)</dd>
+          <dt>Conference</dt><dd>4–7 August 2025 · Tokyo, Japan</dd>
+          <dt>Pages</dt><dd>1–8</dd>
+          <dt>DOI</dt><dd><a href="https://doi.org/10.1109/ICCCN65249.2025.11133983">10.1109/ICCCN65249.2025.11133983</a></dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

@@ -1,0 +1,41 @@
+---
+layout: "portfolio"
+title: "LEO Satellite Communications and Non-Terrestrial Networks"
+description: "Link modeling using Starlink orbital data and joint resource scheduling for low Earth orbit non-terrestrial networks."
+permalink: "/projects/leo-ntn/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>LEO Satellite Communications and Non-Terrestrial Networks (NTN)</h1>
+      <p>I contributed to satellite link modeling and co-developed joint resource allocation for a low Earth orbit network.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Satellite modeling and allocation workflow">
+        <li><strong>Orbit and beams</strong><span>Use Starlink orbital data and phased-array radiation patterns.</span></li>
+        <li><strong>Link budget</strong><span>Model free-space path loss and select modulation based on SNR.</span></li>
+        <li><strong>Resource allocation</strong><span>Choose satellites, beams, channels, and polarizations jointly.</span></li>
+      </ol>
+      <figcaption>Conceptual workflow from orbital and antenna inputs to joint scheduling.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>As satellites move, the available links and their signal quality change. The scheduler has to decide which satellite and beam serve a link, and which channel and polarization to use, while maintaining coverage and managing interference.</p>
+        <h2>My contribution</h2>
+        <p>I contributed to the link model using real-world Starlink ephemeris, phased-array radiation patterns, free-space path loss, link-budget analysis, and SNR-based modulation selection. I co-developed the algorithms that jointly allocate satellites, beams, channels, and polarizations.</p>
+        <h2>Evaluation</h2>
+        <p>The scheduling algorithms achieved 93.2% scheduling efficiency in simulation while maintaining continuous coverage and throughput fairness and avoiding co-channel interference in the evaluated scenarios.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Technical scope</h2>
+        <dl>
+          <dt>System</dt><dd>Low Earth orbit non-terrestrial network</dd>
+          <dt>Inputs</dt><dd>Starlink ephemeris and phased-array radiation patterns</dd>
+          <dt>Reported result</dt><dd>93.2% scheduling efficiency in simulation</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

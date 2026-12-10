@@ -1,0 +1,8 @@
+- label: "Experience"
+  path: "/experience/"
+- label: "Projects"
+  path: "/projects/"
+- label: "Publications"
+  path: "/publications/"
+- label: "Résumé"
+  path: "/cv/"
