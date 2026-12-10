@@ -1,0 +1,42 @@
+---
+layout: "portfolio"
+title: "MIMO Channel Modeling and PHY-Layer Signal Processing"
+description: "MATLAB MIMO channel modeling and the evaluation of beamforming, multiplexing, and detection under channel uncertainty."
+permalink: "/projects/mimo-channel-modeling/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>MIMO Channel Modeling and PHY-Layer Signal Processing</h1>
+      <p>I built a MATLAB simulator to study how fading, channel correlation, and estimation uncertainty affect MIMO signal processing.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Channel modeling and validation workflow">
+        <li><strong>Model</strong><span>Generate fading, Doppler, noise, and spatial or temporal correlation.</span></li>
+        <li><strong>Process</strong><span>Apply beamforming, spatial multiplexing, and receiver detection.</span></li>
+        <li><strong>Validate</strong><span>Compare simulated channel statistics and capacity with theoretical expectations.</span></li>
+      </ol>
+      <figcaption>Conceptual workflow for the MATLAB simulation.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>A receiver that performs well in one channel model can behave differently when paths are correlated or the channel estimate is imperfect. The simulator provides a controlled way to compare those conditions.</p>
+        <h2>My contribution</h2>
+        <p>I built the MATLAB channel model using Clarke’s model, with additive white Gaussian noise, Rayleigh, Rician, and Nakagami fading, Doppler spread, and spatial and temporal correlation.</p>
+        <p>I implemented maximum-SNR and MMSE beamforming, maximum-ratio combining and transmission, Alamouti space-time block coding, and SVD-based spatial multiplexing. I also implemented zero-forcing, MMSE-SIC, and maximum-likelihood detection.</p>
+        <h2>Evaluation</h2>
+        <p>I checked channel statistics and capacity against theory, then evaluated simulated bit error rates under interference, channel correlation, and estimation uncertainty.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Implementation</h2>
+        <dl>
+          <dt>Platform</dt><dd>MATLAB</dd>
+          <dt>Modeling</dt><dd>Clarke’s model, fading and correlation</dd>
+          <dt>Evaluation</dt><dd>Channel statistics, capacity and simulated BER</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

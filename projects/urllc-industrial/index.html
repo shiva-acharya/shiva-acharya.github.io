@@ -1,0 +1,42 @@
+---
+layout: "portfolio"
+title: "URLLC System Design for Industrial Automation"
+description: "Finite-blocklength link modeling and multi-radio-unit coordination for 5G NR industrial automation."
+permalink: "/projects/urllc-industrial/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>URLLC System Design for Industrial Automation</h1>
+      <p>I contributed to finite-blocklength link simulations and co-developed 5G NR radio-unit coordination for ultra-reliable low-latency communication.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Industrial communications design and evaluation workflow">
+        <li><strong>Model the link</strong><span>Estimate block error rates for practical finite-blocklength coding schemes.</span></li>
+        <li><strong>Coordinate radio units</strong><span>Schedule mini-slots, segment payloads, and reuse spectrum spatially.</span></li>
+        <li><strong>Evaluate reliability</strong><span>Assess reliability within the transmission latency budget in simulation.</span></li>
+      </ol>
+      <figcaption>Conceptual workflow linking coding performance with coordinated 5G NR scheduling.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>Industrial traffic can require very reliable delivery within a short transmission window. Coding performance at short blocklengths and the way several radio units share spectrum both affect whether that requirement can be met.</p>
+        <h2>My contribution</h2>
+        <p>I contributed to link-level simulations using tail-biting convolutional, Polar, LDPC, and enhanced BCH codes. We characterized the relationship between signal-to-interference-plus-noise ratio and block error rate under practical modulation and coding schemes.</p>
+        <p>I also co-developed coordination algorithms for multiple O-RAN radio units, using 5G NR mini-slot scheduling, payload segmentation, and spatial spectrum reuse.</p>
+        <h2>Evaluation</h2>
+        <p>The coordinated system achieved 99.9999% reliability within 1 ms transmission latency in simulation. The latency figure refers to transmission in the simulated system.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Technical scope</h2>
+        <dl>
+          <dt>Link modeling</dt><dd>Finite-blocklength coding and SINR–BLER characterization</dd>
+          <dt>Radio coordination</dt><dd>5G NR mini-slots, payload segmentation, and spectrum reuse</dd>
+          <dt>Reported result</dt><dd>99.9999% reliability within 1 ms transmission latency in simulation</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

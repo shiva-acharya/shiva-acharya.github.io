@@ -1,0 +1,42 @@
+---
+layout: "portfolio"
+title: "Wireless Federated Learning for Distributed Edge Intelligence"
+description: "Semi-asynchronous federated learning with adaptive client selection, staleness-aware aggregation, and wireless uplink scheduling."
+permalink: "/projects/wireless-federated-learning/"
+---
+  <main id="main" class="wrap case-study">
+    <a class="text-action back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
+    <header class="case-header">
+      <h1>Wireless Federated Learning for Distributed Edge Intelligence</h1>
+      <p>I co-developed a semi-asynchronous learning framework and co-designed how clients train and send their updates over a shared wireless uplink.</p>
+    </header>
+
+    <figure class="system-diagram">
+      <ol class="signal-flow" aria-label="Wireless federated learning workflow">
+        <li><strong>Train locally</strong><span>Selected clients run local updates with distributed stochastic gradient descent.</span></li>
+        <li><strong>Schedule uploads</strong><span>Use channel quality information to allocate uplink resources and power.</span></li>
+        <li><strong>Aggregate updates</strong><span>Account for the age of incoming updates as the global model evolves.</span></li>
+      </ol>
+      <figcaption>Conceptual workflow connecting client training, the wireless uplink, and model aggregation.</figcaption>
+    </figure>
+
+    <div class="case-grid">
+      <section class="case-copy" aria-label="Engineering details">
+        <h2>Problem</h2>
+        <p>Wireless clients can have different computing speeds, training data, and upload conditions. Their model updates arrive at different times, so the framework has to decide which clients participate, when they transmit, and how to use updates based on older model versions.</p>
+        <h2>My contribution</h2>
+        <p>I co-developed a semi-asynchronous framework that combines distributed stochastic gradient descent, adaptive client selection, and staleness-aware aggregation for clients with heterogeneous computing capabilities and non-identically distributed data.</p>
+        <p>I co-designed the computation and communication strategy, including channel-quality-based OFDMA uplink scheduling and power allocation.</p>
+        <h2>Evaluation</h2>
+        <p>I evaluated convolutional neural network convergence and classification accuracy on MNIST, Fashion-MNIST, and CIFAR-10.</p>
+      </section>
+      <aside class="case-facts" aria-labelledby="implementation-title">
+        <h2 id="implementation-title">Technical scope</h2>
+        <dl>
+          <dt>Learning</dt><dd>Semi-asynchronous federated learning with adaptive client selection</dd>
+          <dt>Wireless uplink</dt><dd>CQI-based OFDMA scheduling and power allocation</dd>
+          <dt>Evaluation</dt><dd>CNN convergence and classification accuracy</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>

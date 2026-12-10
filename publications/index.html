@@ -1,278 +1,58 @@
-<!doctype html>
-<html lang="en" class="no-js">
-
-<head>
-  <meta charset="utf-8">
-
-  <!-- begin SEO -->
-
-  <title>Publications - Shiva Acharya / Personal Website</title>
-
-  <meta property="og:locale" content="en-US">
-  <meta property="og:site_name" content="Shiva Acharya / Personal Website">
-  <meta property="og:title" content="Publications">
-
-  <!-- Use relative paths for canonical URL -->
-  <link rel="canonical" href="/publications/">
-  <meta property="og:url" content="/publications/">
-
-  <script type="application/ld+json">
-    {
-      "@context" : "http://schema.org",
-      "@type" : "Person",
-      "name" : "Shiva Acharya",
-      "url" : "/",
-      "sameAs" : null
-    }
-  </script>
-
-  <!-- end SEO -->
-
-  <!-- Update feed link to use relative path -->
-  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Shiva Acharya / Personal Website Feed">
-
-  <meta name="HandheldFriendly" content="True">
-  <meta name="MobileOptimized" content="320">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <script>
-    document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
-  </script>
-
-  <!-- Use relative path for CSS -->
-  <link rel="stylesheet" href="/assets/css/main.css">
-
-  <meta http-equiv="cleartype" content="on">
-
-  <!-- start custom head snippets -->
-
-  <!-- Update icon links to relative paths -->
-  <link rel="apple-touch-icon" sizes="57x57" href="/images/apple-touch-icon-57x57.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="60x60" href="/images/apple-touch-icon-60x60.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-touch-icon-72x72.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="76x76" href="/images/apple-touch-icon-76x76.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="114x114" href="/images/apple-touch-icon-114x114.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="120x120" href="/images/apple-touch-icon-120x120.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="144x144" href="/images/apple-touch-icon-144x144.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="152x152" href="/images/apple-touch-icon-152x152.png?v=M44lzPylqQ">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png?v=M44lzPylqQ">
-  <link rel="icon" type="image/png" href="/images/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
-  <link rel="icon" type="image/png" href="/images/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
-  <link rel="icon" type="image/png" href="/images/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
-  <link rel="icon" type="image/png" href="/images/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
-  <link rel="manifest" href="/images/manifest.json?v=M44lzPylqQ">
-  <link rel="mask-icon" href="/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
-  <link rel="shortcut icon" href="/images/favicon.ico?v=M44lzPylqQ">
-  <meta name="msapplication-TileColor" content="#000000">
-  <meta name="msapplication-TileImage" content="/images/mstile-144x144.png?v=M44lzPylqQ">
-  <meta name="msapplication-config" content="/images/browserconfig.xml?v=M44lzPylqQ">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="/assets/css/academicons.css" />
-
-  <!-- Support for MathJax -->
-  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-  <!-- end custom head snippets -->
-
-</head>
-
-<body>
-
-  <div class="masthead">
-    <div class="masthead__inner-wrap">
-      <div class="masthead__menu">
-        <nav id="site-nav" class="greedy-nav">
-          <button>
-            <div class="navicon"></div>
-          </button>
-          <ul class="visible-links">
-            <li class="masthead__menu-item masthead__menu-item--lg"><a href="/">Shiva Acharya / Personal Website</a>
-            </li>
-            <li class="masthead__menu-item"><a href="/publications/">Publications</a></li>
-            <li class="masthead__menu-item"><a href="/cv/">CV</a></li>
-            <li class="masthead__menu-item"><a href="/markdown/">Misc</a></li>
-          </ul>
-          <ul class="hidden-links hidden"></ul>
-        </nav>
+---
+layout: "portfolio"
+title: "Publications"
+description: "Shiva Acharya’s journal, magazine, and conference publications in wireless communications, 5G, and O-RAN."
+permalink: "/publications/"
+---
+  <main id="main" class="wrap inner-page bibliography">
+    <header class="page-heading" id="summary">
+      <h1>Publications</h1>
+      <p>My research focuses on real-time algorithms for wireless networks, including 5G beamforming and scheduling, spectrum sharing, and resource allocation when channel information is limited. I also collaborate on wireless federated learning, satellite communications, and reliable communications for industrial automation.</p>
+      <div class="actions">
+        <a class="text-action" href="https://scholar.google.com/citations?user=t0vfvOkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+        <a class="text-action" href="#conference-papers">Conference papers <span aria-hidden="true">↓</span></a>
       </div>
-    </div>
-  </div>
+    </header>
 
-  <div id="main" role="main">
-    <div class="sidebar sticky">
-      <div itemscope itemtype="http://schema.org/Person">
-        <div class="author__avatar">
-          <img src="/images/professional_photo.jpeg" class="author__avatar" alt="Shiva Acharya">
-        </div>
-
-        <div class="author__content">
-          <h3 class="author__name">Shiva Acharya</h3>
-          <p class="author__bio">Graduate Research Assistant</p>
-        </div>
-
-        <div class="author__urls-wrapper">
-          <button class="btn btn--inverse">Follow</button>
-          <ul class="author__urls social-icons">
-            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Blacksburg, VA, USA</li>
-            <li><a href="mailto:acharyashiva@vt.edu"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a>
-            </li>
-            <li><a href="https://scholar.google.com/citations?user=t0vfvOkAAAAJ"><i
-                  class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
-            <li><a href="https://github.com/shiva-acharya"><i class="fab fa-fw fa-github" aria-hidden="true"></i>
-                Github</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="archive">
-      <h1 class="page__title">Publications</h1>
-
-      <div class="wordwrap">You can also find my articles on <a
-          href="https://scholar.google.com/citations?user=t0vfvOkAAAAJ&hl=en">my Google Scholar profile</a>.</div>
-
-      <h2 id="summary"><strong>Summary</strong></h2>
-
-      <p>My research interests lie in real-time algorithm design and resource allocation for wireless networks, with a
-        focus on optimization. Specifically, my research emphasizes:</p>
-
-      <ul>
-        <li><strong>Handling uncertainty:</strong> I work on optimizing wireless network resources under channel
-          uncertainty. My goal is to provide performance guarantees, such as interference protection for primary users
-          in spectrum sharing (CBRS) and data rate guarantees for UEs in MU-MIMO settings. To model channel uncertainty,
-          I explore a novel small-data approach, leveraging limited data samples to offer guarantees without assuming an
-          underlying channel distribution.</li>
-
-        <li><strong>Real-time algorithms:</strong> I also focus on developing algorithms that meet real-time
-          (wall-clock) requirements for 5G applications. For example, I design scheduling algorithms for 5G base
-          stations that satisfy the 1 ms timing requirement under numerology 0, as mandated by the 5G standard.</li>
+    <section class="publication-overview" id="publication-overview" aria-label="Publication overview">
+      <ul class="metric-grid metric-grid-compact" role="list">
+        <li class="metric"><strong>13</strong><span class="metric-label">IEEE publications</span><span class="metric-detail">7 journal and magazine papers · 6 conference papers</span></li>
+        <li class="metric"><strong>6</strong><span class="metric-label">First-author papers</span><span class="metric-detail">Wireless systems and algorithms</span></li>
       </ul>
+    </section>
 
-      <p>In addition, I collaborate closely with colleagues on projects related to satellite communication, applying
-        Deep Reinforcement Learning (DRL) to eMBB/URLLC multiplexing, and enhancing URLLC for industrial automation. You
-        can view more of my work on <a href="https://scholar.google.com/citations?user=t0vfvOkAAAAJ&hl=en"
-          target="_blank">my Google Scholar profile</a>.</p>
+    <section class="section" aria-labelledby="featured-research-title">
+      <h2 id="featured-research-title">Featured Research</h2>
+      <article class="research-feature">
+        <p class="organization">IEEE ICCCN 2025</p>
+        <h3><a href="/publications/savitar/">Savitar: A Multi-Timescale Spectrum-Efficient Scheduler for O-RAN</a></h3>
+        <p>Savitar coordinates spectrum allocation, modulation and coding, and beamforming across three O-RAN timescales. In the simulation, all 20 users met their required rates in at least 90% of intervals, with spectrum use comparable to Rudra. The real-time beamforming update ran within 1 ms on a Tesla V100.</p>
+        <a class="text-action" href="/publications/savitar/">Read the research overview <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
 
+    <section class="section" aria-labelledby="journals-papers">
       <h2 id="journals-papers">Journal and Magazine Papers</h2>
-      <ul>
-        <li>
-          <p><strong>[J4]</strong> <strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Lou, and Y.T. Hou,
-            “<a href="https://ieeexplore.ieee.org/abstract/document/11112703">A Spectrum-Efficient Solution with Data
-              Rate Guarantees in 5G/Next-G Networks</a>,”
-            <em>IEEE Internet of Things Journal</em>, 04 Aug. 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[J3]</strong> S. Li, N. Jiang, C. Li, <strong>S. Acharya</strong>, Y. Wu, W. Xie, W. Lou, and Y.T.
-            Hou,
-            “<a href="https://ieeexplore.ieee.org/abstract/document/11097062">Real-time MU-MIMO Beamforming with Limited
-              Channel Samples in 5G Networks</a>,”
-            <em>IEEE Transactions on Mobile Computing</em>, 25 July 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[J2]</strong> <strong>S. Acharya</strong>, S. Li, N. Jiang, Y. Wu, Y.T. Hou, W. Lou, and W. Xie,
-            “<a href="https://ieeexplore.ieee.org/abstract/document/11062689">Real-Time Scheduling for GAA Users’
-              Coexistence in CBRS Using O-RAN Architecture</a>,”
-            <em>IEEE Transactions on Cognitive Communications and Networking</em>, 01 July 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[J1]</strong> <strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Xie, W. Lou, and Y.T. Hou,
-            “<a href="https://ieeexplore.ieee.org/abstract/document/10972225">A New Approach to Tackle Channel
-              Uncertainty with Limited Data Samples</a>,”
-            <em>IEEE Wireless Communications Magazine</em>, 21 April 2025
-          </p>
-        </li>
+      <ul class="publication-list" role="list">
+        <li><span class="paper-id">J7</span><div><h3><a href="https://doi.org/10.1109/JIOT.2026.3752531">Atalanta: A Bandwidth-Conserving URLLC Scheduler for Industrial Automation</a></h3><p>B. Zhou, Y. Shi, Y. Wu, <strong>S. Acharya</strong>, L. DaSilva, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Internet of Things Journal</cite> · <time datetime="2026-11-11">11 November 2026</time></p></div></li>
+        <li><span class="paper-id">J6</span><div><h3><a href="https://doi.org/10.1109/JSAC.2026.3745308">WOS+: Wait-for-Optimal-Set for Wireless Federated Learning</a></h3><p>F. Zhou, Y. Shi, Y. Wu, <strong>S. Acharya</strong>, L. DaSilva, S. Kompella, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Journal on Selected Areas in Communications</cite> · <time datetime="2026-11-02">2 November 2026</time></p></div></li>
+        <li><span class="paper-id">J5</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11195824/">Cyrus+: A DRL-Based Puncturing Solution to URLLC/eMBB Multiplexing in O-RAN</a></h3><p>E. Ghoreishi, B. Abolhassani, Y. Huang, <strong>S. Acharya</strong>, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Transactions on Machine Learning in Communications and Networking</cite> · <time datetime="2025-10-07">7 October 2025</time></p></div></li>
+        <li><span class="paper-id">J4</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11112703">A Spectrum-Efficient Solution with Data Rate Guarantees in 5G/Next-G Networks</a></h3><p><strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Internet of Things Journal</cite> · <time datetime="2025-08-04">4 August 2025</time></p></div></li>
+        <li><span class="paper-id">J3</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11097062">Real-time MU-MIMO Beamforming with Limited Channel Samples in 5G Networks</a></h3><p>S. Li, N. Jiang, C. Li, <strong>S. Acharya</strong>, Y. Wu, W. Xie, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Transactions on Mobile Computing</cite> · <time datetime="2025-07-25">25 July 2025</time></p></div></li>
+        <li><span class="paper-id">J2</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/11062689">Real-Time Scheduling for GAA Users’ Coexistence in CBRS Using O-RAN Architecture</a></h3><p><strong>S. Acharya</strong>, S. Li, N. Jiang, Y. Wu, Y. T. Hou, W. Lou, and W. Xie</p><p class="venue"><cite>IEEE Transactions on Cognitive Communications and Networking</cite> · <time datetime="2025-07-01">1 July 2025</time></p></div></li>
+        <li><span class="paper-id">J1</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/10972225">A New Approach to Tackle Channel Uncertainty with Limited Data Samples</a></h3><p><strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Xie, W. Lou, and Y. T. Hou</p><p class="venue"><cite>IEEE Wireless Communications</cite> · <time datetime="2025-04-21">21 April 2025</time></p></div></li>
       </ul>
+    </section>
 
+    <section class="section" aria-labelledby="conference-papers">
       <h2 id="conference-papers">Conference Papers</h2>
-      <ul>
-        <li>
-          <p><strong>[C6]</strong> Y.-H. Kao, Y. Shi, <strong>S. Acharya</strong>, L. DaSilva, W. Lou, Y.T. Hou,
-            “An Analytical Framework for Throughput Maximization in LEO Satellite Communications,”
-            <em>Accepted at IEEE GLOBECOM</em>, Taipei, Taiwan, 08–12 Dec. 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[C5]</strong> F. Zhou, Y. Shi, Y. Wu, <strong>S. Acharya</strong>, L. DaSilva, S. Kompella, W.
-            Lou, Y.T. Hou,
-            “WOS: An Optimized Scheduling Scheme for Federated Learning in Dynamic Wireless Networks,”
-            <em>Accepted at IEEE MILCOM</em>, Los Angeles, CA, USA, 06–10 Oct. 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[C4]</strong> <strong>S. Acharya</strong>, S. Li, W. Lou, and Y.T. Hou,
-            “<a href="https://ieeexplore.ieee.org/document/11133983">Savitar: A Multi-Timescale Spectrum-Efficient
-              Scheduler for O-RAN</a>,”
-            <em>Proc. IEEE ICCCN</em>, Tokyo, Japan, 04–07 Aug. 2025
-          </p>
-        </li>
-        <li>
-          <p><strong>[C3]</strong> <strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Lou, and Y.T. Hou,
-            “<a href="https://ieeexplore.ieee.org/abstract/document/10773760">Rudra: Minimizing Spectrum Usage
-              With
-              Data
-              Rate Guarantee in Next-G Communications</a>,” <em>Proc. IEEE
-              MILCOM, pp. 1130-1137</em>, Washington D.C., USA, 2024
-          </p>
-        </li>
-        <li>
-          <p><strong>[C2]</strong> <strong>E. Ghoreishi</strong>, B. Abolhassani, Y. Huang, <strong>S.
-              Acharya</strong>,
-            W. Lou, and Y.T. Hou,
-            “<a href="https://ieeexplore.ieee.org/document/10637645">Cyrus: A DRL-based Puncturing Solution to
-              URLLC/eMBB Multiplexing in O-RAN</a>,”
-            <em>Proc. IEEE ICCCN, pp. 1-9</em>, Kailua-Kona, HI, USA, 2024
-          </p>
-        </li>
-        <li>
-          <p><strong>[C1]</strong> <strong>S. Acharya</strong>, S. Li, N. Jiang, Y. Wu, Y.T. Hou, W. Lou, and W.
-            Xie,
-            “<a href="https://ieeexplore.ieee.org/document/10298305">Mitra: An O-RAN based Real-Time Solution for
-              Coexistence between General and Priority Users in CBRS</a>,” <em>Proc. IEEE MASS, pp. 295-303</em>,
-            Toronto, Canada, 25-27 Sept. 2023
-          </p>
-        </li>
+      <ul class="publication-list" role="list">
+        <li><span class="paper-id">C6</span><div><h3><a href="https://doi.org/10.1109/GLOBECOM59602.2025.11432347">An Analytical Framework for Throughput Maximization in LEO Satellite Communications</a></h3><p>Y.-H. Kao, Y. Shi, <strong>S. Acharya</strong>, L. DaSilva, W. Lou, and Y. T. Hou</p><p class="venue"><cite>Proc. IEEE GLOBECOM</cite> · <span class="citation-date">8–12 December 2025</span> · pp. 3579–3585</p></div></li>
+        <li><span class="paper-id">C5</span><div><h3><a href="https://doi.org/10.1109/MILCOM64451.2025.11310259">WOS: An Optimized Scheduling Scheme for Federated Learning in Dynamic Wireless Networks</a></h3><p>F. Zhou, Y. Shi, Y. Wu, <strong>S. Acharya</strong>, L. DaSilva, S. Kompella, W. Lou, and Y. T. Hou</p><p class="venue"><cite>Proc. IEEE MILCOM</cite> · <span class="citation-date">6–10 October 2025</span> · pp. 832–837</p></div></li>
+        <li><span class="paper-id">C4</span><div><h3><a href="https://ieeexplore.ieee.org/document/11133983">Savitar: A Multi-Timescale Spectrum-Efficient Scheduler for O-RAN</a></h3><p><strong>S. Acharya</strong>, S. Li, W. Lou, and Y. T. Hou</p><p class="venue"><cite>Proc. IEEE ICCCN</cite> · <span class="citation-date">4–7 August 2025</span> · pp. 1–8</p></div></li>
+        <li><span class="paper-id">C3</span><div><h3><a href="https://ieeexplore.ieee.org/abstract/document/10773760">Rudra: An Algorithm for Optimizing Spectrum Efficiency with Data Rate Guarantee in Next-G Communications</a></h3><p><strong>S. Acharya</strong>, S. Li, Y. Wu, N. Jiang, W. Lou, and Y. T. Hou</p><p class="venue"><cite>Proc. IEEE MILCOM</cite> · <span class="citation-date">28 October–1 November 2024</span> · pp. 1130–1137</p></div></li>
+        <li><span class="paper-id">C2</span><div><h3><a href="https://ieeexplore.ieee.org/document/10637645">Cyrus: A DRL-Based Puncturing Solution to URLLC/eMBB Multiplexing in O-RAN</a></h3><p>E. Ghoreishi, B. Abolhassani, Y. Huang, <strong>S. Acharya</strong>, W. Lou, and Y. T. Hou</p><p class="venue"><cite>Proc. IEEE ICCCN</cite> · <span class="citation-date">29–31 July 2024</span> · pp. 1–9</p></div></li>
+        <li><span class="paper-id">C1</span><div><h3><a href="https://ieeexplore.ieee.org/document/10298305">Mitra: An O-RAN Based Real-Time Solution for Coexistence between General and Priority Users in CBRS</a></h3><p><strong>S. Acharya</strong>, S. Li, N. Jiang, Y. Wu, Y. T. Hou, W. Lou, and W. Xie</p><p class="venue"><cite>Proc. IEEE MASS</cite> · <span class="citation-date">25–27 September 2023</span> · pp. 295–303</p></div></li>
       </ul>
-    </div>
-  </div>
-
-  <div class="page__footer">
-    <footer>
-      <a href="/sitemap/">Sitemap</a>
-
-      <div class="page__footer-follow">
-        <ul class="social-icons">
-          <li><strong>Follow:</strong></li>
-          <li><a href="https://github.com/shiva-acharya"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-          </li>
-          <li><a href="/feed.xml"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
-        </ul>
-      </div>
-
-      <div class="page__footer-copyright">&copy; 2024 Shiva Acharya. Powered by <a href="http://jekyllrb.com"
-          rel="nofollow">Jekyll</a> &amp; <a
-          href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a
-          href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
-    </footer>
-  </div>
-
-  <!-- Use relative path for JS -->
-  <script src="/assets/js/main.min.js"></script>
-
-  <script>
-    (function (i, s, o, g, r, a, m) {
-      i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-        (i[r].q = i[r].q || []).push(arguments)
-      }, i[r].l = 1 * new Date(); a = s.createElement(o),
-        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-    ga('create', '', 'auto');
-    ga('send', 'pageview');
-  </script>
-</body>
-
-</html>
+    </section>
+  </main>
